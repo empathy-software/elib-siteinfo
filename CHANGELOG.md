@@ -2,11 +2,19 @@
 # Changelog
 
 
+<<<<<<< Updated upstream
 ## [4.1.4] - 2026-03-31
 
 ### Fixed
 
 - Return type
+=======
+## [4.1.4] - 2026-11-30
+
+### Fixed
+
+- Resolve Memcached via `CACHE_HOST` (or compose hostname `app` / `app-{stack}`) instead of rewriting `DB_SERVER`. Shared staging `mysql` + multi-stack `nginx-proxy` made the old `db-` → `cache-` mapping collide or miss Memcached entirely.
+>>>>>>> Stashed changes
 
 
 ## [4.1.3] - 2026-03-22
