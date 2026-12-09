@@ -2,6 +2,20 @@
 # Changelog
 
 
+## [4.2.0] - 2026-12-09
+
+### Added
+
+- Vendor-aware SEO: `SiteInfo::forVendor()`, `resolveVendorId()`, `cacheKey()`, and per-key fallback from vendor rows to global (`vendor_id IS NULL`).
+- Optional DI `SiteInfoVendorResolver` callable for storefront Host → vendor mapping.
+- Unscoped-admin vendor scope picker on SEO settings (soft dependency on `VendorContext` / `VendorModel`).
+- Plugin caches under `site_info_{vendorId}` when scoped.
+
+### Fixed
+
+- Settings save loop used `break` when a POST key was missing; now `continue`.
+
+
 ## [4.1.5] - 2026-11-30
 
 ### Fixed
